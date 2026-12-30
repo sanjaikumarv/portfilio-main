@@ -1,12 +1,7 @@
 "use server";
 
 import nodemailer from "nodemailer";
-import {
-  googleOAuthClientId,
-  googleOAuthClientSecret,
-  googleOAuthRefreshToken,
-  smtpUser,
-} from "./env";
+import { user, host, pass, port } from "./env";
 
 export async function sendEmail(formData: any) {
   const { name, email, subject, message } = formData;
@@ -15,19 +10,21 @@ export async function sendEmail(formData: any) {
   }
 
   const transporter = nodemailer.createTransport({
-    service: "gmail",
+    host,
+    port,
+    secure: Number(port) === 465,
     auth: {
-      type: "OAuth2",
-      user: smtpUser,
-      clientId: googleOAuthClientId,
-      clientSecret: googleOAuthClientSecret,
-      refreshToken: googleOAuthRefreshToken,
+      user,
+      pass,
+      tls: {
+        rejectUnauthorized: false,
+      },
     },
   });
 
   try {
     await transporter.sendMail({
-      from: smtpUser,
+      from: user,
       to: "devsanjaikumarv@gmail.com",
       subject: `Portfolio Contact: ${subject}`,
       text: `Name: ${name}\nEmail: ${email}\n\nMessage: ${message}`,

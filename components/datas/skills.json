@@ -45,7 +45,8 @@
       { "name": "Mongoose", "level": 94, "highlight": true },
       { "name": "Redis", "level": 85, "highlight": true },
       { "name": "PostgreSQL", "level": 86, "highlight": true },
-      { "name": "Prisma", "level": 88, "highlight": false }
+      { "name": "Prisma", "level": 88, "highlight": false },
+      { "name": "Vector DB", "level": 50, "highlight": false }
     ]
   },
   {
@@ -54,7 +55,17 @@
     "icon": "Cpu",
     "skills": [
       { "name": "System Design", "level": 80, "highlight": true },
-      { "name": "Distributed Systems", "level": 60, "highlight": true },
+      { "name": "Event Driven", "level": 70, "highlight": true },
+      {
+        "name": "Software Architecture (Monolith & Microservices)",
+        "level": 60,
+        "highlight": true
+      },
+      {
+        "name": "Distributed Systems Design",
+        "level": 60,
+        "highlight": true
+      },
       { "name": "API Integration", "level": 95, "highlight": true },
       { "name": "Database Design", "level": 80, "highlight": true }
     ]
@@ -73,7 +84,7 @@
     ]
   },
   {
-    "category": "Tools & Platforms",
+    "category": "AI Tools & Platforms",
     "description": "Developer tooling, tracking and collaborative ecosystems",
     "icon": "Terminal",
     "skills": [
@@ -81,8 +92,30 @@
       { "name": "Bitbucket", "level": 86, "highlight": false },
       { "name": "Jira", "level": 88, "highlight": false },
       { "name": "Supabase", "level": 84, "highlight": false },
-      { "name": "Nextra", "level": 88, "highlight": false },
-      { "name": "Contentful", "level": 82, "highlight": false }
+      { "name": "Claude", "level": 84, "highlight": false },
+      { "name": "Antigravity", "level": 84, "highlight": true },
+      { "name": "ChatGPT", "level": 84, "highlight": true }
+    ]
+  },
+  {
+    "category": "AI Fundamentals",
+    "description": "Generative AI, Large Language Models, retrieval-augmented generation, and AI-powered application development",
+    "icon": "BrainCircuit",
+    "skills": [
+      { "name": "Generative AI", "level": 60, "highlight": true },
+      {
+        "name": "Large Language Models (LLMs)",
+        "level": 50,
+        "highlight": true
+      },
+      {
+        "name": "Retrieval-Augmented Generation (RAG)",
+        "level": 60,
+        "highlight": true
+      },
+      { "name": "Embeddings & Vector Search", "level": 60, "highlight": true },
+      { "name": "AI Agents", "level": 50, "highlight": true },
+      { "name": "Hugging Face", "level": 40, "highlight": false }
     ]
   }
 ]

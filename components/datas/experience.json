@@ -14,40 +14,41 @@
       "PostgreSQL",
       "Docker"
     ],
-    "description": "Contributed to the architecture and end-to-end development of an AI-powered Learning Management System (LMS), focusing on scalable application design, full-stack development, and AI feature integration.",
+    "description": "Contributed to the architecture and end-to-end engineering of an AI-powered Learning Management System (LMS), translating business requirements into scalable application workflows through full-stack development, system design, and AI service integration.",
     "achievements": [
-      "Contributed to application architecture and system design using Next.js, NestJS, TypeScript, and AWS.",
-      "Designed reusable frontend components, backend APIs, and business logic across interconnected application modules.",
-      "Developed core LMS features, including authentication, course management, examinations, live classes, and attendance tracking.",
-      "Integrated AI-powered capabilities, including curriculum generation, AI tutoring, exam proctoring, and automated answer evaluation.",
-      "Implemented real-time classroom features, including audio/video streaming, chat, polls, collaborative whiteboards, and attendance tracking.",
-      "Collaborated across frontend, backend, and AI services to deliver maintainable, scalable, and reliable application features."
+      "Designed application architecture and contributed to high-level and low-level system design, defining frontend structure, backend services, data models, and integration workflows.",
+      "Owned end-to-end feature development across frontend and backend, including reusable UI components, REST APIs, business logic, and database integration.",
+      "Engineered core LMS modules covering authentication, course management, examinations, live classes, and attendance tracking.",
+      "Integrated AI-powered services for curriculum generation, AI tutoring, exam proctoring, and automated answer evaluation in collaboration with AI engineers.",
+      "Designed and implemented real-time classroom capabilities using WebRTC, including audio/video streaming, chat, polls, collaborative whiteboards, and attendance tracking.",
+      "Collaborated with project managers and cross-functional engineering teams to translate business requirements into maintainable, reliable, and scalable technical solutions."
     ]
   },
   {
     "title": "Full Stack Developer",
     "company": "ACMO Software Solutions Pvt Ltd (Australia)",
     "location": "Tamil Nadu, India (Remote)",
-    "period": "September 2025 - November 2025",
+    "period": "September 2025 – November 2025",
     "technologies": [
       "Electron",
       "Nextra",
       "React",
       "TypeScript",
       "Node.js",
-      "Cross-Platform"
+      "Cross-Platform Development"
     ],
-    "description": "Worked on 2 projects and coordinated with team members to define project scope and deliver features efficiently",
+    "description": "Contributed to two software projects, coordinating with team members to understand requirements, define implementation workflows, and deliver documentation and desktop application solutions.",
     "achievements": [
-      "Worked on the ACMO Documentation project, creating a comprehensive documentation system using Nextra to enhance user understanding of product features and workflows.",
-      "Sync Client - Developed a cross-platform desktop application using Electron that automates folder monitoring and file uploads, improving workflow efficiency for invoice processing."
+      "Developed the ACMO Documentation platform using Nextra and React, structuring product documentation to improve accessibility and understanding of application features and workflows.",
+      "Designed and developed a cross-platform desktop synchronization client using Electron, implementing automated folder monitoring and cloud file uploads to streamline invoice-processing workflows.",
+      "Contributed to application development, integration, debugging, and feature delivery while collaborating with team members on technical requirements and implementation."
     ]
   },
   {
     "title": "Full Stack Developer",
     "company": "Plenitude IT SDN BHD (Malaysia)",
     "location": "Tamil Nadu, India (Remote)",
-    "period": "July 2022 - August 2025",
+    "period": "July 2022 – August 2025",
     "technologies": [
       "React",
       "Next.js",
@@ -57,20 +58,20 @@
       "REST APIs",
       "Tailwind CSS"
     ],
-    "description": "Worked as a Full Stack Developer, building and maintaining web applications using modern technologies like React, Next.js, Node.js, and MongoDB. Responsible for developing both frontend and backend components, implementing new features, and ensuring optimal performance.",
+    "description": "Designed, developed, and maintained full-stack applications across multiple business domains, taking ownership of frontend and backend implementation, API architecture, database integration, and application performance.",
     "achievements": [
-      "Developed and maintained multiple client projects with high satisfaction rates",
-      "Optimized application performance resulting in 40% faster load times",
-      "Delivered projects within deadlines, ensuring timely releases",
-      "Collaborated with cross-functional teams to define, design, and ship new features",
-      "Implemented best practices in code quality and testing, reducing bugs by 30%"
+      "Architected and delivered full-stack application features using React, Next.js, Node.js, Express.js, and MongoDB across multiple client projects.",
+      "Designed RESTful APIs, database schemas, business logic, and third-party integrations to support end-to-end application workflows.",
+      "Optimized frontend rendering and application performance, achieving up to 40% faster load times.",
+      "Collaborated with cross-functional teams and stakeholders to translate business requirements into technical solutions and deliver production-ready features.",
+      "Applied software engineering best practices, code quality standards, and testing practices, contributing to a reported 30% reduction in bugs."
     ]
   },
   {
-    "title": "Freelancer",
+    "title": "Freelance Full Stack Developer",
     "company": "Self-employed",
     "location": "Remote",
-    "period": "July 2021 - July 2022",
+    "period": "July 2021 – July 2022",
     "technologies": [
       "JavaScript",
       "React",
@@ -79,11 +80,11 @@
       "CSS3",
       "REST APIs"
     ],
-    "description": "Worked on 2+ projects, developing websites and web applications for own usage. Managed the entire development lifecycle from requirement gathering to deployment and maintenance.",
+    "description": "Independently developed web applications and websites, handling the complete development lifecycle from requirement analysis and implementation to deployment and maintenance.",
     "achievements": [
-      "Successfully delivered 2+ projects for own skill development and usage",
-      "Built responsive and accessible web applications",
-      "Implemented SEO best practices resulting in improved search rankings"
+      "Designed and developed 2+ web projects, managing frontend implementation, backend integration, and application workflows.",
+      "Built responsive and accessible user interfaces using React, JavaScript, HTML5, and CSS3.",
+      "Implemented REST API integrations and SEO best practices to improve application functionality and discoverability."
     ]
   }
 ]
